@@ -5,7 +5,7 @@ Technicien informatique à Lomé, au Togo : réseaux, systèmes et cybersécurit
 J'administre les systèmes et les réseaux, et je veille à leur sécurité. Je construis aussi des outils internes et des tableaux de bord Power BI pour faciliter le suivi et les tâches du quotidien.
 
 - **Formation :** Master en Réseaux et Systèmes d'Information
-- **Sujet que je creuse :** l'IA au service d'un SIEM, avec Wazuh
+- **Ce qui m'intéresse :** l'IA appliquée à la cybersécurité et aux outils du quotidien
 - **Cap :** la gouvernance informatique et la cybersécurité
 
 La plupart de mes repos sont privés. Mes réalisations sont présentées dans mon portfolio.
